@@ -1,5 +1,9 @@
 # Bolão da Copa 2026
 
+## Resultado
+
+![Resultado da aplicação](./prints/resultado.png)
+
 ## Descrição
 
 Projeto desenvolvido como atividade prática da disciplina Desenvolvimento de Aplicações Orientadas a Componentes.
